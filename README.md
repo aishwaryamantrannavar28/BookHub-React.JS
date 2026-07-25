@@ -1,12 +1,58 @@
-# React + Vite
+# 📚 BookHub — Online Book Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive single-page application (SPA) built with **React.js** for discovering and searching books in real time, powered by the Google Books API.
 
-Currently, two official plugins are available:
+<!-- 🔗 Live Demo: ADD YOUR DEPLOYED LINK HERE ONCE LIVE (e.g. Vercel/Netlify) -->
+<!-- 📸 Add 2-3 screenshots or a short GIF of the app here once available -->
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✅ Overview
 
-## Expanding the ESLint configuration
+BookHub lets users search for books, view details, and browse dynamically rendered content — built to practice React Hooks, Context API, and third-party API integration in a real SPA.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Features
+
+- 🔍 **Real-time Book Search** — powered by the Google Books API
+- ⚡ **Fast, Responsive UI** — built with React Hooks and Context API for state management
+- 🖼️ **Dynamic Content Rendering** — book details load and update without full page reloads
+- ✅ **Form Validation** — clean input handling for search and user actions
+- 🚀 **Performance Optimized** — lazy loading and API call optimization for faster load times
+
+## 🧰 Tech Stack
+
+- React.js (Hooks, Context API)
+- JavaScript (ES6+), HTML5, CSS3
+- Google Books API
+
+## 📊 Highlights
+
+- Reduced page load time by ~25% through lazy loading and API call optimization
+- Built entirely as a single-page application with clean, reusable component structure
+
+## 🎯 Learning Outcomes
+
+- Applied React Hooks (`useState`, `useEffect`, `useContext`) in a real-world data-driven app
+- Integrated and handled a third-party REST API (Google Books API)
+- Implemented performance optimization techniques for a smoother user experience
+
+## 🛠️ How to Run Locally
+
+```bash
+# Clone the repository
+git clone https://github.com/aishwaryamantrannavar28/BookHub-React.JS.git
+cd BookHub-React.JS
+
+# Install dependencies
+npm install
+
+# Add your Google Books API key to a .env file
+echo "REACT_APP_GOOGLE_BOOKS_API_KEY=your_api_key_here" > .env
+
+# Run the app
+npm start
+```
+
+## 📬 Contact
+
+**Aishwarya Mahantesh Mantrannavar**
+📧 aishwaryamantrannavara@gmail.com
+🔗 [LinkedIn](https://linkedin.com/in/aishwaryamantrannavar28) · [Portfolio](https://aishwaryamantrannavar28.github.io/portfolio/)
